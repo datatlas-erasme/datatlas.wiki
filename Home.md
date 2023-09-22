@@ -17,7 +17,9 @@ La vidéo tutoriel : [https://vimeo.com/831569090?share=copy](https://vimeo.com/
 ### Ajouter et filtrer des données
     
 Ajouter et filtrer des données : [https://vimeo.com/831570364?share=copy](https://vimeo.com/831570364?share=copy)
+
 Importer des données depuis data.grandlyon : [https://vimeo.com/867186945?share=copy](https://vimeo.com/867186945?share=copy)
+
 Importer des données depuis un tableur : [https://vimeo.com/867189812?share=copy](https://vimeo.com/867189812?share=copy) 
     
 ### Personnaliser sa carte
