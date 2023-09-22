@@ -1,6 +1,6 @@
-Bienvenue sur le wiki DatAtlas ! 
-![Logos(1)](https://github.com/datatlas-erasme/datatlas/assets/33604381/ee65f466-0ca3-438c-805f-76ad4dc7bb23)
 
+![Logos(1)](https://github.com/datatlas-erasme/datatlas/assets/33604381/ee65f466-0ca3-438c-805f-76ad4dc7bb23)
+Bienvenue sur le wiki [DatAtlas](https://dev-datatlas.datagora.erasme.org/) ! 
 
 Vous venez d’avoir accès à DatAtlas et souhaitez mieux comprendre le fonctionnement de cet outil ? Cette page est faite pour vous ! Retrouvez la présentation du projet, les tutoriels, la FAQ et échangez avec d’autres utilisateurs ! 
 
@@ -32,4 +32,7 @@ La vidéo tutoriel : [https://vimeo.com/831571186?share=copy](https://vimeo.com/
 
 # Aller plus loin 
 
-Vous ave d'autres questions ? Vous souhaitez une évolution de l'outil ? Proposez nous là par mail, nous tenterons de l'intégrer au plus vite ! 
+Vous avez d'autres questions ? Vous souhaitez une évolution de l'outil ? Proposez nous là par mail, nous tenterons de l'intégrer au plus vite ! 
+
+Un projet mené par Erasme, laboratoire d'innovation de la Métropole de Lyon, avec le soutien de France Relance
+
