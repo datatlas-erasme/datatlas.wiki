@@ -32,7 +32,11 @@ La vidéo tutoriel : [https://vimeo.com/831571186?share=copy](https://vimeo.com/
 
 # Aller plus loin 
 
-Vous avez d'autres questions ? Vous souhaitez une évolution de l'outil ? Proposez nous là par mail, nous tenterons de l'intégrer au plus vite ! 
+Vous avez d'autres questions ? Peut être la réponse se trouve déjà dans la FAQ : 
+
+Vous souhaitez une évolution de l'outil ? Proposez nous là par mail, nous tenterons de l'intégrer au plus vite ! 
+
+
 
 Un projet mené par Erasme, laboratoire d'innovation de la Métropole de Lyon, avec le soutien de France Relance
 
