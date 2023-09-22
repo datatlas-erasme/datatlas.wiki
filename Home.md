@@ -2,7 +2,7 @@
 ![Logos(1)](https://github.com/datatlas-erasme/datatlas/assets/33604381/ee65f466-0ca3-438c-805f-76ad4dc7bb23)
 Bienvenue sur le wiki [DatAtlas](https://dev-datatlas.datagora.erasme.org/) ! 
 
-Vous venez d’avoir accès à DatAtlas et souhaitez mieux comprendre le fonctionnement de cet outil ? Cette page est faite pour vous ! Retrouvez la présentation du projet, les tutoriels, la FAQ et échangez avec d’autres utilisateurs ! 
+Vous venez d’avoir accès à DatAtlas et souhaitez mieux comprendre le fonctionnement de cet outil ? Cette page est faite pour vous ! Retrouvez la présentation du projet, les tutoriels et la FAQ ! 
 
 # Découvrir le projet
 
