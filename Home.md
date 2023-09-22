@@ -32,7 +32,7 @@ La vidéo tutoriel : [https://vimeo.com/831571186?share=copy](https://vimeo.com/
 
 # Aller plus loin 
 
-Vous avez d'autres questions ? Peut être la réponse se trouve déjà dans la FAQ : 
+Vous avez d'autres questions ? Peut être la réponse se trouve déjà dans la foire aux questions du projet : [https://github.com/datatlas-erasme/datatlas/wiki/FAQ-du-projet](https://github.com/datatlas-erasme/datatlas/wiki/FAQ-du-projet)
 
 Vous souhaitez une évolution de l'outil ? Proposez nous là par mail, nous tenterons de l'intégrer au plus vite ! 
 
