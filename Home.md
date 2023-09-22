@@ -6,7 +6,7 @@ Vous venez d’avoir accès à DatAtlas et souhaitez mieux comprendre le fonctio
 
 # Découvrir le projet
 
-La vidéo de présentation :[https://vimeo.com/819397705](https://vimeo.com/819397705)
+La vidéo de présentation : [https://vimeo.com/819397705](https://vimeo.com/819397705)
 
 La page de présentation du projet : [https://datagora.erasme.org/projets/datatlas/](https://datagora.erasme.org/projets/datatlas/)
 
