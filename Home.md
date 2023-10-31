@@ -28,7 +28,7 @@ Importer des données depuis un tableur : [https://vimeo.com/867189812?share=cop
 La vidéo tutoriel : [https://vimeo.com/831571186?share=copy](https://vimeo.com/831571186?share=copy)
     
 ### Publier sa carte
-La vidéo tutoriel : [https://vimeo.com/83157183?share=copy](https://vimeo.com/831571186?share=copy)
+La vidéo tutoriel : [https://vimeo.com/83157183?share=copy](https://vimeo.com/831571183?share=copy)
 
 # Aller plus loin 
 
